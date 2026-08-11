@@ -1,0 +1,78 @@
+:root {
+  /* Notebook graph paper — a single deliberate world.
+     White grid paper, blue ballpoint ink, red pen as the accent. */
+  --board: #d7e0eb;
+  --bg: #d7e0eb;
+  --bg-panel: #e9eef5;
+  --bg-row-alt: #dbe4ef;
+  --ink: #24406e;
+  --ink-muted: #62759a;
+  --rule: rgba(36, 64, 110, 0.32);
+  --rule-faint: rgba(36, 64, 110, 0.18);
+  --accent: #c4483a;
+  --accent-ink: #9c3629;
+  --accent-soft: rgba(196, 72, 58, 0.1);
+  --code-bg: rgba(36, 64, 110, 0.09);
+  --code-ink: #24406e;
+  --font-thai: 'Mali', 'Noto Sans Thai', 'Leelawadee UI', 'Sarabun', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace;
+
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--font-thai);
+  background-color: var(--board);
+  background-image:
+    repeating-linear-gradient(
+      to right,
+      rgba(36, 64, 110, 0.14) 0,
+      rgba(36, 64, 110, 0.14) 1px,
+      transparent 1px,
+      transparent 22px
+    ),
+    repeating-linear-gradient(
+      to bottom,
+      rgba(36, 64, 110, 0.14) 0,
+      rgba(36, 64, 110, 0.14) 1px,
+      transparent 1px,
+      transparent 22px
+    ),
+    repeating-linear-gradient(
+      to right,
+      rgba(36, 64, 110, 0.24) 0,
+      rgba(36, 64, 110, 0.24) 1.5px,
+      transparent 1.5px,
+      transparent 110px
+    ),
+    repeating-linear-gradient(
+      to bottom,
+      rgba(36, 64, 110, 0.24) 0,
+      rgba(36, 64, 110, 0.24) 1.5px,
+      transparent 1.5px,
+      transparent 110px
+    );
+  background-attachment: fixed;
+}
+
+code {
+  font-family: var(--font-mono);
+  background: var(--code-bg);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.9em;
+}

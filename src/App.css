@@ -1,0 +1,463 @@
+.app {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 28px 18px 60px;
+  min-height: 100vh;
+  position: relative;
+}
+
+.topbar {
+  margin-bottom: 16px;
+  position: relative;
+}
+
+.ink-doodle {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  width: 58px;
+  height: 58px;
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-style: italic;
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  color: var(--accent);
+  text-transform: uppercase;
+  margin: 0 0 10px;
+}
+
+.topbar h1 {
+  font-size: 25px;
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: var(--ink);
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 20px;
+  padding: 5px;
+  background: var(--bg-panel);
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+}
+
+.tab {
+  flex: 1;
+  border: none;
+  background: transparent;
+  padding: 12px 8px;
+  font-family: var(--font-thai);
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.tab.active {
+  background: var(--accent-ink);
+  color: #fdf6ef;
+  box-shadow: 1.5px 1.5px 0 rgba(36, 64, 110, 0.2);
+}
+
+/* Reference screen */
+.search-bar input {
+  width: 100%;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background: var(--bg-panel);
+  color: var(--ink);
+  font-size: 14px;
+  padding: 10px 12px;
+  box-sizing: border-box;
+  font-family: var(--font-thai);
+  box-shadow: 1px 1px 0 rgba(43, 76, 130, 0.08);
+}
+
+.search-bar input::placeholder {
+  color: var(--ink-muted);
+}
+
+.search-bar input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.cat-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0 6px;
+}
+
+.chip {
+  flex: 0 0 auto;
+  border: 1px solid var(--rule);
+  background: var(--bg-panel);
+  color: #506890;
+  border-radius: 999px;
+  padding: 7px 14px;
+  font-size: 12.5px;
+  font-weight: 600;
+  font-family: var(--font-thai);
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: 1px 1px 0 rgba(43, 76, 130, 0.08);
+}
+
+.chip.active {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 600;
+  box-shadow: 1px 1px 0 rgba(196, 72, 58, 0.22);
+}
+
+.cat-desc {
+  color: var(--ink-muted);
+  font-size: 13px;
+  margin: 0 0 14px;
+  line-height: 1.6;
+  font-style: italic;
+}
+
+.card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.empty {
+  color: var(--ink-muted);
+  font-size: 13.5px;
+  text-align: center;
+  padding: 24px 0;
+}
+
+.formula-card {
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background: var(--bg-panel);
+  padding: 12px 14px;
+  box-shadow: 1.5px 1.5px 0 rgba(43, 76, 130, 0.06);
+}
+
+.formula-card.expanded {
+  border-color: var(--accent);
+  box-shadow: 1.5px 1.5px 0 rgba(196, 72, 58, 0.16);
+}
+
+.card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+
+.fn-name {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 14.5px;
+  color: var(--ink);
+  letter-spacing: 0.01em;
+}
+
+.chevron {
+  font-family: var(--font-mono);
+  color: var(--ink-muted);
+  font-size: 15px;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px dashed var(--rule);
+  border-radius: 4px;
+}
+
+.formula-chip {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  background: var(--code-bg);
+  color: var(--code-ink);
+  padding: 4px 9px;
+  border-radius: 3px;
+  cursor: pointer;
+  border: 1px dashed var(--rule);
+  margin-bottom: 8px;
+  max-width: 100%;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.formula-chip:hover {
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+.formula-chip.copied {
+  border-style: solid;
+  border-color: var(--accent);
+  color: var(--accent-ink);
+  background: var(--accent-soft);
+}
+
+.card-desc {
+  font-size: 13px;
+  color: var(--ink-muted);
+  margin: 0 0 10px;
+  line-height: 1.6;
+}
+
+.card-breakdown {
+  font-size: 12.5px;
+  color: var(--ink);
+  background: var(--code-bg);
+  border-left: 2px solid var(--accent);
+  padding: 8px 10px;
+  margin: 0 0 10px;
+  line-height: 1.6;
+  border-radius: 0 4px 4px 0;
+}
+
+.try-btn {
+  width: 100%;
+  border: 1px solid var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  font-family: var(--font-thai);
+  font-weight: 600;
+  font-size: 13px;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 1.5px 1.5px 0 rgba(196, 72, 58, 0.22);
+}
+
+.try-btn:active {
+  box-shadow: none;
+  transform: translate(1px, 1px);
+}
+
+/* Calculator screen */
+.calc-topbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.back-btn {
+  border: 1px solid var(--rule);
+  background: var(--bg-panel);
+  color: var(--ink);
+  font-family: var(--font-thai);
+  font-size: 13px;
+  padding: 7px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  flex: 0 0 auto;
+  box-shadow: 1px 1px 0 rgba(43, 76, 130, 0.1);
+}
+
+.calc-hint-inline {
+  font-size: 12px;
+  color: var(--ink-muted);
+  margin: 0;
+  font-style: italic;
+}
+
+.formula-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: var(--bg-panel);
+  padding: 6px 8px;
+}
+
+.cell-ref {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--accent-ink);
+  background: var(--accent-soft);
+  border-radius: 4px;
+  padding: 6px 10px;
+  min-width: 42px;
+  text-align: center;
+}
+
+.breakdown-panel {
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--accent);
+  background: var(--bg-panel);
+  border-radius: 0 6px 6px 0;
+  padding: 9px 12px;
+  margin-bottom: 14px;
+  box-shadow: 1.5px 1.5px 0 rgba(43, 76, 130, 0.08);
+}
+
+.breakdown-fn {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 12px;
+  color: var(--accent-ink);
+}
+
+.breakdown-text {
+  font-size: 12.5px;
+  color: var(--ink);
+  margin: 4px 0 0;
+  line-height: 1.6;
+}
+
+.formula-input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font-family: var(--font-mono);
+  font-size: 14px;
+  color: var(--ink);
+  padding: 6px 4px;
+  outline: none;
+  min-width: 0;
+}
+
+.formula-display {
+  text-align: left;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow-x: auto;
+  border-radius: 4px;
+}
+
+.formula-display.empty {
+  color: var(--ink-muted);
+}
+
+.formula-display.copied {
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+}
+
+.formula-display.copied::after {
+  content: 'คัดลอกแล้ว';
+  margin-left: 8px;
+  font-family: var(--font-thai);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--accent-ink);
+}
+
+.grid-wrap {
+  overflow: auto;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: var(--bg-panel);
+  max-height: 60vh;
+}
+
+table.grid {
+  border-collapse: collapse;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+table.grid th,
+table.grid td {
+  border: 1px solid var(--rule-faint);
+}
+
+table.grid thead th {
+  position: sticky;
+  top: 0;
+  background: var(--bg-row-alt);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-muted);
+  padding: 6px 4px;
+  z-index: 2;
+  min-width: 76px;
+  border-bottom: 1px solid var(--rule);
+}
+
+table.grid th.corner {
+  position: sticky;
+  left: 0;
+  top: 0;
+  z-index: 3;
+  min-width: 30px;
+}
+
+table.grid th.rowhead {
+  position: sticky;
+  left: 0;
+  background: var(--bg-row-alt);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-muted);
+  padding: 4px 6px;
+  z-index: 1;
+  border-right: 1px solid var(--rule);
+}
+
+table.grid td {
+  padding: 0;
+  height: 30px;
+  background: var(--bg-panel);
+}
+
+table.grid td.selected {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.cell-display {
+  padding: 5px 8px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: cell;
+  min-height: 20px;
+  color: var(--ink);
+}
+
+.cell-input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+  padding: 5px 8px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  background: var(--bg-panel);
+  color: var(--ink);
+  box-sizing: border-box;
+}
+
+.hint {
+  margin-top: 12px;
+  font-family: var(--font-mono);
+  font-style: italic;
+  font-size: 11px;
+  color: var(--ink-muted);
+}
